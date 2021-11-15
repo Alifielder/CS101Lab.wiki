@@ -18,3 +18,4 @@ Set “oneOccCounter” to 0, then add 1 for the keys that only occur once
 Print the number of oneOccCounter and UniqueC(found with the length) 
 Except:
 If the user enters an unrecognized file, print that warning to them and have them try again. Break the loop
+https://github.com/Alifielder/CS101Lab/tree/main/Assignment10 
