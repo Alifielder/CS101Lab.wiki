@@ -2,3 +2,4 @@ Importing turtle. Set class Point(object) as the instructions list. Define funct
 [](https://1drv.ms/u/s!AliB3lTCgkilg4x6b1B_l0HHGRNf1Q?e=qdZij9)<-Code
 [](https://1drv.ms/u/s!AliB3lTCgkilg4x729ljYxPJM--35w?e=nb4Ykt)<-Code
 [](https://1drv.ms/u/s!AliB3lTCgkilg4x8w6cr--xjlwtzSA?e=2MNwdB)<-Output
+https://github.com/Alifielder/CS101Lab/blob/main/import%20turtle.py
