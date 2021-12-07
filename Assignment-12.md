@@ -1,5 +1,5 @@
 Importing turtle. Set class Point(object) as the instructions list. Define function __init__ and take the x,y, and color information. Set the self.(x,y,color) to its respective variable. Define draw function. I used the same information from the instructions. Define draw_action and call turtle.dot(). Set a new class for Box. Define __init__ with new x and y coordinates, as well as height and color. Set the self for each of those. Define draw_action(self). For loop, iterating in a range of 2. Set the turtle forward the amount in “width”. Turn 90 with .right(). Forward with the amount in height. Right again. Set a new class for BoxFilled(Box). Def __init__ takes x,y,width, height, color, and fillcolor. In def draw_action(), draw the box from the Box class. Fill with the fill color. Repeat the same for the circle, but I replaced height and width with radius. In the main, I set attributes for p, b, c, and cf.
-https://1drv.ms/u/s!AliB3lTCgkilg4x6b1B_l0HHGRNf1Q?e=qdZij9
-https://1drv.ms/u/s!AliB3lTCgkilg4x729ljYxPJM--35w?e=nb4Ykt
-https://1drv.ms/u/s!AliB3lTCgkilg4x8w6cr--xjlwtzSA?e=2MNwdB
+https://1drv.ms/u/s!AliB3lTCgkilg4x6b1B_l0HHGRNf1Q?e=qdZij9  <-Code
+https://1drv.ms/u/s!AliB3lTCgkilg4x729ljYxPJM--35w?e=nb4Ykt  <-Code
+https://1drv.ms/u/s!AliB3lTCgkilg4x8w6cr--xjlwtzSA?e=2MNwdB  <-Output
 https://github.com/Alifielder/CS101Lab/blob/main/import%20turtle.py
